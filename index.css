@@ -1,0 +1,86 @@
+
+body {
+    background-color: #424141; 
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+
+form {
+    background-color: #333333; 
+    color: #ffffff;            
+    padding: 39px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(87, 35, 230, 0.5);
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    height:650px;
+   align-items: center;
+    gap: 60px;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+label {
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+
+input, textarea {
+    background-color: #504e4e;    
+    border: 1px solid #555;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 15px;
+    color: white;             
+}
+
+
+button {
+    background-color: #6c01f8;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#separ1{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#separ2{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+#separ3{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+#separ4{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+#separ5{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
